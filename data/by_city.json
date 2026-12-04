@@ -1,0 +1,6 @@
+[
+  {"city": "Chicago", "airport_fpk": 1.9921, "other_fpk": 2.5875, "raw_diff": -0.5954, "raw_lo": -0.6629, "raw_hi": -0.5279, "raw_p": 0.0, "matched_diff": 0.0497, "matched_lo": -0.0629, "matched_hi": 0.1623, "matched_p": 0.387244, "raw_p_label": "< 0.001", "matched_p_label": "0.387"},
+  {"city": "Houston", "airport_fpk": 1.8576, "other_fpk": 2.1541, "raw_diff": -0.2965, "raw_lo": -0.3493, "raw_hi": -0.2437, "raw_p": 0.0, "matched_diff": -0.049, "matched_lo": -0.1144, "matched_hi": 0.0163, "matched_p": 0.141293, "raw_p_label": "< 0.001", "matched_p_label": "0.141"},
+  {"city": "Los Angeles", "airport_fpk": 1.977, "other_fpk": 2.037, "raw_diff": -0.06, "raw_lo": -0.1314, "raw_hi": 0.0114, "raw_p": 0.0999, "matched_diff": 0.0486, "matched_lo": -0.0267, "matched_hi": 0.1238, "matched_p": 0.20622, "raw_p_label": "0.100", "matched_p_label": "0.206"},
+  {"city": "New York", "airport_fpk": 2.0647, "other_fpk": 2.9121, "raw_diff": -0.8474, "raw_lo": -0.9378, "raw_hi": -0.757, "raw_p": 0.0, "matched_diff": 0.062, "matched_lo": -0.0326, "matched_hi": 0.1566, "matched_p": 0.199534, "raw_p_label": "< 0.001", "matched_p_label": "0.200"}
+]

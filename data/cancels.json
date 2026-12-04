@@ -1,0 +1,4 @@
+[
+  {"group": "Airport", "requests": 6763, "driver_cancels": 278, "driver_rate": 0.0411, "rider_cancels": 677, "rider_rate": 0.1001},
+  {"group": "Non-airport", "requests": 13030, "driver_cancels": 619, "driver_rate": 0.0475, "rider_cancels": 1392, "rider_rate": 0.1068}
+]

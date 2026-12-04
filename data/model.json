@@ -1,0 +1,4 @@
+[
+  {"model": "Airport only", "r2": 0.0239, "holdout_rmse": 1.1789, "airport_coef": -0.4474, "airport_p": 0.0, "airport_p_label": "< 0.001"},
+  {"model": "Airport + distance + surge + city", "r2": 0.6157, "holdout_rmse": 0.7115, "airport_coef": 0.007, "airport_p": 0.725703, "airport_p_label": "0.726"}
+]

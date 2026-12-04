@@ -1,0 +1,10 @@
+[
+  {"band": "0–5", "airport_fpk": null, "other_fpk": 3.5471, "airport_n": 0, "other_n": 2526},
+  {"band": "5–10", "airport_fpk": null, "other_fpk": 2.2946, "airport_n": 0, "other_n": 2771},
+  {"band": "10–15", "airport_fpk": null, "other_fpk": 2.0744, "airport_n": 2, "other_n": 1778},
+  {"band": "15–20", "airport_fpk": 2.1882, "other_fpk": 1.99, "airport_n": 1198, "other_n": 1269},
+  {"band": "20–25", "airport_fpk": 2.0414, "other_fpk": 1.9574, "airport_n": 1917, "other_n": 1032},
+  {"band": "25–30", "airport_fpk": 1.9, "other_fpk": 1.94, "airport_n": 1111, "other_n": 696},
+  {"band": "30–40", "airport_fpk": 1.8175, "other_fpk": 1.909, "airport_n": 1177, "other_n": 702},
+  {"band": "40+", "airport_fpk": 1.6934, "other_fpk": 1.8782, "airport_n": 403, "other_n": 245}
+]

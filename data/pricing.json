@@ -1,0 +1,7 @@
+[
+  {"term": "Intercept", "label": "Flat fee per trip ($)", "coef": 2.5, "p": 0.0, "p_label": "< 0.001"},
+  {"term": "distance_km", "label": "Per km ($)", "coef": 1.1, "p": 0.0, "p_label": "< 0.001"},
+  {"term": "duration_mins", "label": "Per minute ($)", "coef": 0.2, "p": 0.0, "p_label": "< 0.001"},
+  {"term": "airport", "label": "Airport adjustment ($)", "coef": 0.0, "p": 0.47751, "p_label": "0.478"},
+  {"term": "r2", "label": "R² (share of base fare explained)", "coef": 1.0, "p": null}
+]

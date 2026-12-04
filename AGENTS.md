@@ -1,6 +1,6 @@
 # Project
-BUS 310 RideShare analysis. Question: [your one business question].
-Segment: [exact definition].
+BUS 310 RideShare analysis. Question: do airport trips earn more per km than regular trips?
+Segment: completed trips; airport trip = pickup or drop-off in a location with zone_type = 'airport'.
 
 # Rules
 - The database is read-only. Never try to change it.

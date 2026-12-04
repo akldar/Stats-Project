@@ -1,0 +1,4 @@
+[
+  {"group": "Airport", "trips": 5808, "avg_fare": 51.14, "avg_km": 26.5, "avg_min": 45.17, "fare_per_km": 1.975, "median_fare_per_km": 1.6215, "fare_per_min": 1.2017, "surge_share": 0.2348},
+  {"group": "Non-airport", "trips": 11019, "avg_fare": 27.91, "avg_km": 13.55, "avg_min": 24.1, "fare_per_km": 2.4233, "median_fare_per_km": 1.8274, "fare_per_min": 1.3712, "surge_share": 0.2404}
+]
