@@ -2,7 +2,7 @@
 
 **Business question:** Do airport trips earn more per km than regular trips, and should the company add an airport surcharge or pay drivers an airport bonus?  
 **Segment:** Completed trips (16,827), Jan 2022 – Jun 2024, in New York, Chicago, Los Angeles and Houston. An *airport trip* starts or ends in one of the 7 airport zones (`locations.zone_type = 'airport'`): 5,808 airport vs 11,019 non-airport trips.  
-**Live dashboard:** [Add your `streamlit.app` link here]
+**Live dashboard:** https://rideshare-airport-trips.streamlit.app
 
 ## How to re-run this project
 
